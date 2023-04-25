@@ -1,0 +1,15 @@
+{
+  "name": "news-engine-django",
+  "version": "0.0.1",
+  "description": "News-Engine Django",
+  "main": "index.js",
+  "author": "Ruslan Shakirov",
+  "license": "MIT",
+  "dependencies": {
+    "bootstrap": "^5.2.2",
+    "jquery": "^3.6.1"
+  },
+  "devDependencies": {
+    "gulp": "^4.0.2"
+  }
+}

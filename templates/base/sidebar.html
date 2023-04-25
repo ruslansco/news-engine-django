@@ -1,0 +1,135 @@
+{% load static %}
+{% block content %}
+			<!-- Sidebar -->
+            <div id="sidebar">
+                <div class="inner">
+                    
+  
+
+                    <nav id="menu" class="text-justify">
+                    <!-- Search -->
+                    <section id="search" class="alt">
+                        <form method="post" action="#">
+                            <input type="text" name="query" id="query" placeholder="Поиск" />
+                        </form>
+                    </section>
+                        <ul class="nav nav-pills flex-column mb-auto">
+                            <li class="nav-item">
+                              <a id=active-tab href="#" class="nav-link" aria-current="page">
+                                <svg class="bi me-2" width="16" height="16"><use xlink:href="#home"></use></svg>
+                                Главная
+                              </a>
+                            </li>
+                            <li>
+                              <a href="#" class="nav-link text-white">
+                                <svg class="bi me-2" width="16" height="16"><use xlink:href="#speedometer2"></use></svg>
+                                Новости
+                              </a>
+                            </li>
+                            <li>
+                              <a href="#" class="nav-link text-white">
+                                <svg class="bi me-2" width="16" height="16"><use xlink:href="#table"></use></svg>
+                                Мир
+                              </a>
+                            </li>
+                            <li>
+                              <a href="#" class="nav-link text-white">
+                                <svg class="bi me-2" width="16" height="16"><use xlink:href="#grid"></use></svg>
+                                Кыргызстан
+                              </a>
+                            </li>
+                            <li>
+                              <a href="#" class="nav-link text-white">
+                                <svg class="bi me-2" width="16" height="16"><use xlink:href="#people-circle"></use></svg>
+                                Экономика
+                              </a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link text-white">
+                                  <svg class="bi me-2" width="16" height="16"><use xlink:href="#people-circle"></use></svg>
+                                  Спорт
+                                </a>
+                              </li>
+                              <li>
+                                <a href="#" class="nav-link text-white">
+                                  <svg class="bi me-2" width="16" height="16"><use xlink:href="#people-circle"></use></svg>
+                                  Наука
+                                </a>
+                              </li>
+                              <li>
+                                <a href="#" class="nav-link text-white">
+                                  <svg class="bi me-2" width="16" height="16"><use xlink:href="#people-circle"></use></svg>
+                                  Онлайн Чат
+                                </a>
+                              </li>
+                              <li>
+                                <a href="#" class="nav-link text-white">
+                                  <svg class="bi me-2" width="16" height="16"><use xlink:href="#people-circle"></use></svg>
+                                  Спорт
+                                </a>
+                              </li>
+                          </ul>
+                        </nav>
+
+
+                    <!-- Section -->
+                        <section>
+                            <header class="major">
+                                <h2>Get in touch</h2>
+                            </header>
+                            <p>Sed varius enim lorem ullamcorper dolore aliquam aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore. Proin sed aliquam facilisis ante interdum. Sed nulla amet lorem feugiat tempus aliquam.</p>
+                            <ul class="contact">
+                                <li class="icon solid fa-envelope"><a href="#">info@la.kg</a></li>
+                                <li class="icon solid fa-phone">(000) 000-0000</li>
+                                <li class="icon solid fa-home">1234 Somewhere Road #8254<br />
+                                Бишкек, Кыргызстан</li>
+                            </ul>
+                        </section>
+
+                    <!-- Footer -->
+                        <footer id="footer">
+                            <p class="copyright">&copy; Untitled. All rights reserved. Demo Images: <a href="https://unsplash.com">Unsplash</a>. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+                        </footer>
+                        <nav>
+                            <header class="major wow fadeInLeft"  data-wow-duration="2s" data-wow-delay="2.5s" >
+                            <h2>Quote of the Day</h2>
+                            <div class="stripb"></div>
+                            </header>
+                            
+                            <div id="container" class="wow fadeInLeft"  data-wow-duration="2s" data-wow-delay="2.5s">"Twenty years from now you will be more disappointed by the things that 
+                            
+                             <div id="flip">
+                             <div><div>YOU DIDN'T DO</div></div>
+                            
+                             </div>than by the ones you did do."</div>
+                            <p class="wow fadeInLeft"  data-wow-duration="2s" data-wow-delay="2s">-Mark Twain</p>
+
+                            </nav>
+
+                                                <!-- Section -->
+                        <section>
+                            <header class="major">
+                                <h2>Ante interdum</h2>
+                            </header>
+                            <div class="mini-posts">
+                                <article>
+                                    <a href="#" class="image"><img src="{% static 'images/pic07.jpg' %}" alt="" /></a>
+                                    <p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore aliquam.</p>
+                                </article>
+                                <article>
+                                    <a href="#" class="image"><img src="{% static 'images/pic08.jpg' %}" alt="" /></a>
+                                    <p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore aliquam.</p>
+                                </article>
+                                <article>
+                                    <a href="#" class="image"><img src="{% static 'images/pic09.jpg' %}" alt="" /></a>
+                                    <p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore aliquam.</p>
+                                </article>
+                            </div>
+                            <ul class="actions">
+                                <li><a href="#" class="button">More</a></li>
+                            </ul>
+                        </section>
+                            
+                </div>
+            </div>
+            {% endblock %}

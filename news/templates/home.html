@@ -1,0 +1,66 @@
+{% extends 'base/layout.html' %}
+{% load static %}
+{% block content %}		
+						
+{%include 'base/banner.html' %}
+
+						
+<section id="skills">
+	<header class="major text-center wow fadeInRight"  data-wow-duration="1s" data-wow-delay="0.5s">
+	<h2>TECHNICAL SKILLS</h2>
+	<div class="strip text-center"><img alt="Activity" src="{% static 'images/title/title-about.png' %}"></div>
+	</header>
+	<!--WORK EXPERIENCE -->
+	
+						<div class="work-experience work-grids row text-center">
+							<!-- Break -->
+							<div class="col-md-4 w-grid wow fadeInLeft"  data-wow-duration="2s" data-wow-delay="1.5s" >
+								<div class="work-grid">
+			<h3>Frameworks & Libraries</h3>
+			<div class="work-grid-info">
+	
+				<div class="border"></div>
+	
+			
+					<p>React | Django | MVC Laravel | Flask | Vue.js | MySQL | Pandas| MongoDB | FastAPI | PySpark | Android Studio | Selenium</p>
+	
+			
+			</div>
+		</div>
+	</div>
+	
+							<div class="col-md-4 w-grid wow fadeInUp"  data-wow-duration="2s" data-wow-delay="1s" >
+								<div class="work-grid">
+									<h3>Programming Languages</h3>
+									<div class="work-grid-info">
+	
+										<div class="border"></div>
+									
+											<p>Python | PHP | JavaScript | SQL | Typescript | Java | HTML/CSS</p>
+	
+									
+									</div>
+								</div>
+							</div>
+				
+							<div class="col-md-4 w-grid wow fadeInRight"  data-wow-duration="2s" data-wow-delay="2s" >
+													<div class="work-grid">
+									<h3>Tools & Others</h3>
+									<div class="work-grid-info">
+	
+										<div class="border"></div>
+														<p>RESTful APIs | NginX/Apache | Redis | Docker | Swagger | Vapor | Jenkins | Git | Agile/Scrum | Jira | Amazon AWS
+															</p>
+	
+									</div>
+								</div>
+							</div>
+
+						</div>
+	
+					<!--WORK EXPERIENCE -->
+	</section>
+{% include 'news-section.html' %}
+
+{% include 'base/footer.html' %}
+{% endblock %}

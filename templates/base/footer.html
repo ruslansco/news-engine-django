@@ -1,0 +1,59 @@
+{% load static %}
+{% block content %}
+<!--CONTACT FORM-->
+<section id="contact">
+    <header class="major text-center">
+    <h2>Онлайн Чат</h2>
+    <div class="strip text-center"><img alt="Contact icon" src="{% static 'images/title/title-chat.png' %}"></div>
+    </header>
+    <div class="col-md-10 col-centered">
+                    <h3 class="wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.5s" >Drop Me A Line</h3>
+                    <div class="stripb"></div>
+                    <form class="input-wrapper" name="contactform" method="post" action="https://formspree.io/f/xvodqnja">
+                                <div class="row gtr-uniform">
+                                    <div class="col-6 col-12-xsmall wow fadeInRight" data-wow-duration="2s" data-wow-delay="1s" >
+                                        <input id="demo-name" name="name" placeholder="Name" type="text" value="">
+                                    </div>
+                                    <div class="col-6 col-12-xsmall wow fadeInRight" data-wow-duration="2s" data-wow-delay="1.5s" >
+                                        <input id="demo-email" name="_replyto" placeholder="Email" type="email" value="">
+                                    </div><!-- Break -->
+                                    <div class="col-12 wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.5s">
+                                        <select id="demo-category" name="demo-category">
+                                            <option value="">
+                                                - Category -
+                                            </option>
+                                            <option value="1">
+                                                Human Resources
+                                            </option>
+                                            <option value="1">
+                                                Administration
+                                            </option>
+                                            <option value="1">
+                                                Personal Message
+                                            </option>
+                                        </select>
+                                    </div><!-- Break -->
+                                    <div class="col-6 col-12-small">
+                                        <input id="demo-copy" name="demo-copy" type="checkbox"> <label for="demo-copy">Email me a copy</label>
+                                    </div>
+                                    <div class="col-6 col-12-small">
+                                        <input checked id="demo-human" name="Human" type="checkbox"> <label for="demo-human">I am a human</label>
+                                    </div><!-- Break -->
+                                    <div class="col-12 wow fadeInRight" data-wow-duration="2s" data-wow-delay="2.5s">
+                                        <textarea id="demo-message" name="message" placeholder="Enter your message" rows="6" maxlength="500"></textarea>
+                                    </div><!-- Break -->
+                                    <div class="col-12 wow fadeInRight" data-wow-duration="2s" data-wow-delay="2s" >
+                                        <ul class="actions">
+                                            <li><input class="primary" type="submit" name="name"id="send_submit" value="Send Message"></li>
+                                            <li><input type="reset" value="Reset"></li>
+                                        </ul>
+                                                    <ul class="actions"><li><div class="g-recaptcha" id='g-recaptcha2' data-sitekey="6LeELtEeAAAAABKqVCOLTcuzCuEJnRh8t4f2dw1f"></div></li></ul>
+                                    </div>
+                </div>
+                </form>
+    
+                            <div class="clearfix"></div>
+                </div>
+    
+    </section>
+    {% endblock %}
