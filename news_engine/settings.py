@@ -23,7 +23,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SECRET_KEY = os.getenv("DJANGO_SECRET_KEY", get_random_secret_key())
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = os.getenv("DEBUG", "False") == "True"
+DEBUG = "TRUE"
 #This is a helper variable that you will use to determine when to connect to your Postgres database and when to connect to a local SQLite database for testing.
 DEVELOPMENT_MODE = os.getenv("DEVELOPMENT_MODE", "False") == "True"
 
@@ -125,11 +125,11 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/2.2/howto/static-files/
 
-STATIC_URL = '/vendor/'
+STATIC_URL = '/static/'
 
-STATICFILES_DIRS = [
-    os.path.join(BASE_DIR, 'news/static'),
-    os.path.join(BASE_DIR, 'vendor'),  # populated by gulp
-]
-
+#STATICFILES_DIRS = [
+#    os.path.join(BASE_DIR, 'news/static'),
+#    os.path.join(BASE_DIR, 'vendor'),  # populated by gulp
+#]
+STATIC_URL = '/static/'
 DEFAULT_AUTO_FIELD='django.db.models.AutoField' 

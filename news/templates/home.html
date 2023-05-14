@@ -7,7 +7,7 @@
 						
 <section id="skills">
 	<header class="major text-center wow fadeInRight"  data-wow-duration="1s" data-wow-delay="0.5s">
-	<h2>TECHNICAL SKILLS</h2>
+	<h2>Топ Новости на Сегодня</h2>
 	<div class="strip text-center"><img alt="Activity" src="{% static 'images/title/title-about.png' %}"></div>
 	</header>
 	<!--WORK EXPERIENCE -->
@@ -63,4 +63,18 @@
 {% include 'news-section.html' %}
 
 {% include 'base/footer.html' %}
+<script>
+	function convertTZ(date, tzString) {
+	return new Date((typeof date === "string" ? new Date(date) : date).toLocaleString("en-US", {timeZone: tzString}));   
+	}
+	function myClock() {         
+	  setTimeout(function() {   
+		const date = new Date();
+		const n = convertTZ(date, "Asia/Bishkek");
+		document.getElementById("demo").innerHTML = n.toLocaleTimeString();
+		myClock();             
+	  }, 1000)
+	}
+	myClock();    
+	</script>
 {% endblock %}
